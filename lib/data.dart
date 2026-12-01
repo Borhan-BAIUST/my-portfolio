@@ -58,7 +58,7 @@ const githubUrl = 'https://github.com/Borhan-BAIUST';
 const linkedinUrl = 'https://www.linkedin.com/in/mdborhan/';
 const pubDevUrl = 'https://pub.dev/packages/flutter_zoom_image';
 // Flutter Web serves bundled assets under assets/<asset path>.
-const cvUrl = 'assets/assets/MD_Borhan_Uddin_Resume.pdf';
+const cvUrl = 'assets/assets/MD_Borhan_Uddin_Flutter_Developer_Resume.pdf';
 
 const navItems = [
   'Work',
@@ -102,8 +102,8 @@ const projects = <Project>[
     ],
     links: [
       LinkRef('Play Store',
-          'https://play.google.com/store/apps/details?id=com.devxhub.skmobile'),
-      LinkRef('App Store', 'https://apps.apple.com/app/skmobile/id000000006'),
+          'https://play.google.com/store/apps/details?id=com.devxhub.skmobileschool'),
+      LinkRef('App Store', 'https://apps.apple.com/app/id6475169754'),
     ],
   ),
   Project(
@@ -112,8 +112,8 @@ const projects = <Project>[
     domain: 'Lifestyle',
     status: 'Live',
     summary:
-        'A daily companion for prayer, reading and worship tracking, tuned to '
-        'each user\'s mosque and time zone.',
+        'An Islamic daily-practice app for prayer, Quran reading and worship '
+        'tracking, tuned to each user\'s mosque and time zone.',
     metric: '10K+ downloads',
     stack: [
       'BLoC',
@@ -131,9 +131,8 @@ const projects = <Project>[
     ],
     links: [
       LinkRef('Play Store',
-          'https://play.google.com/store/apps/details?id=com.devxhub.muslimtimes'),
-      LinkRef('App Store',
-          'https://apps.apple.com/app/muslim-times-pro/id000000007'),
+          'https://play.google.com/store/apps/details?id=com.devxhub.muslimtimespro'),
+      LinkRef('App Store', 'https://apps.apple.com/app/id6740039144'),
     ],
   ),
   Project(
@@ -153,13 +152,13 @@ const projects = <Project>[
     ],
     links: [
       LinkRef('User app · Play Store',
-          'https://play.google.com/store/apps/details?id=com.farenow.user'),
-      LinkRef('User app · App Store',
-          'https://apps.apple.com/app/farenow/id000000001'),
+          'https://play.google.com/store/apps/details?id=com.app.farenow'),
+      LinkRef(
+          'User app · App Store', 'https://apps.apple.com/app/id1638701755'),
       LinkRef('Provider app · Play Store',
           'https://play.google.com/store/apps/details?id=com.farenow.provider'),
       LinkRef('Provider app · App Store',
-          'https://apps.apple.com/app/farenow-provider/id000000002'),
+          'https://apps.apple.com/app/id1638701698'),
     ],
   ),
   Project(
@@ -179,11 +178,6 @@ const projects = <Project>[
       'Live driver and passenger location tracking on Google Maps with Firebase Realtime Database.',
       'Ride request and acceptance flow, in-app chat, trip history, and driver and passenger profiles.',
     ],
-    links: [
-      LinkRef('Play Store',
-          'https://play.google.com/store/apps/details?id=com.devxhub.rideshare'),
-      LinkRef('App Store', 'https://apps.apple.com/app/rideshare/id000000003'),
-    ],
   ),
   Project(
     no: '05',
@@ -200,8 +194,8 @@ const projects = <Project>[
     ],
     links: [
       LinkRef('Play Store',
-          'https://play.google.com/store/apps/details?id=com.devxhub.proofsell'),
-      LinkRef('App Store', 'https://apps.apple.com/app/proofsell/id000000004'),
+          'https://play.google.com/store/apps/details?id=com.proofsell.customer'),
+      LinkRef('App Store', 'https://apps.apple.com/app/id6755882846'),
     ],
   ),
   Project(
@@ -219,15 +213,15 @@ const projects = <Project>[
       'Fully responsive layout for desktop, tablet and mobile browsers, with secure patient-doctor messaging.',
       'Complex state across multiple services and multi-step flows, managed with GetX.',
     ],
-    links: [LinkRef('myhealthmatch.com', 'https://myhealthmatch.com/')],
+    links: [LinkRef('myhealthmatch.ai', 'https://myhealthmatch.ai/')],
   ),
   Project(
     no: '07',
     name: 'Notivio',
     domain: 'Productivity',
     status: 'Live',
-    summary: 'A reminder and notification manager with custom categories and '
-        'flexible scheduling.',
+    summary: 'A notes, reminders and task planner with custom alert categories '
+        'and flexible scheduling.',
     stack: ['BLoC', 'Firebase Cloud Messaging'],
     built: [
       'Custom alert categories, scheduling, notification history and user preferences, with push delivery through FCM.',
@@ -235,7 +229,7 @@ const projects = <Project>[
     links: [
       LinkRef('Play Store',
           'https://play.google.com/store/apps/details?id=com.devxhub.notivio'),
-      LinkRef('App Store', 'https://apps.apple.com/app/notivio/id000000008'),
+      LinkRef('App Store', 'https://apps.apple.com/app/id6748751923'),
     ],
   ),
   Project(
@@ -255,12 +249,25 @@ const projects = <Project>[
     no: '09',
     name: 'Skate App',
     domain: 'Community',
-    status: 'Built',
-    summary:
-        'A community app for skaters to log sessions, find spots and connect.',
+    status: 'On hold',
+    summary: 'A community app for skaters to log sessions, find spots and '
+        'connect. Released to Play Store internal testing and TestFlight '
+        'before the project was put on hold.',
     stack: ['BLoC', 'Firestore', 'Google Maps SDK'],
     built: [
       'Session logging, skate-spot discovery on Google Maps, a community feed and social sharing.',
+    ],
+  ),
+  Project(
+    no: '10',
+    name: 'POM (Peace of Mind)',
+    domain: 'Planning',
+    status: 'In testing',
+    summary: 'A planning app that lets users organize their funeral and '
+        'end-of-life arrangements.',
+    stack: ['GetX'],
+    built: [
+      'Planning flows for funeral and end-of-life arrangements, built with GetX; in pre-release testing.',
     ],
   ),
 ];
@@ -295,6 +302,7 @@ const roles = <Role>[
     points: [
       'Prototyped a billing information app to cut time spent on manual billing queries.',
       'Mapped and visualized active gas network connections for field maintenance teams.',
+      'Gathered requirements from several departments so the tools matched real workflows.',
     ],
   ),
 ];
@@ -317,7 +325,7 @@ const toolkit = <SkillGroup>[
     'Custom animations',
     'Home-screen widgets',
     'Platform channels, deep linking',
-    'Localization, theming',
+    'Localization (intl), theming',
   ]),
   SkillGroup('State & Architecture', [
     'BLoC / Cubit, Riverpod',
@@ -330,7 +338,8 @@ const toolkit = <SkillGroup>[
     'Firebase: Auth, Firestore, Realtime DB',
     'Storage, FCM, Remote Config',
     'Supabase, MySQL',
-    'REST APIs, Dio, WebSockets',
+    'REST APIs, Dio (interceptors, token refresh)',
+    'WebSockets',
     'Hive, sqflite, secure storage',
   ]),
   SkillGroup('Maps & Payments', [
@@ -342,6 +351,7 @@ const toolkit = <SkillGroup>[
   SkillGroup('Testing & Release', [
     'Unit, widget, integration tests',
     'mocktail, bloc_test',
+    'DevTools performance profiling',
     'GitHub Actions, Codemagic, Fastlane',
     'Build flavors, Firebase App Distribution',
     'Play Console, App Store Connect',
