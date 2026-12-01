@@ -5,10 +5,86 @@
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Md Borhan Uddin — Flutter Developer</title>
-  <meta name="description" content="Md Borhan Uddin, Flutter developer in Cumilla, Bangladesh. 3.5+ years building Android, iOS and Flutter Web apps, seven of them live in the stores.">
+
+  <!-- Search -->
+  <title>Md Borhan Uddin — Flutter Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Md Borhan Uddin, a Flutter developer from Cumilla, Bangladesh. 3.5+ years building Android, iOS and Flutter Web apps — 7 live in the stores, including apps with 10K+ downloads.">
+  <meta name="author" content="Md Borhan Uddin">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://mdborhanuddin.netlify.app/">
+
+  <!-- Link previews (LinkedIn, WhatsApp, Facebook, X) -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Md Borhan Uddin">
+  <meta property="og:url" content="https://mdborhanuddin.netlify.app/">
   <meta property="og:title" content="Md Borhan Uddin — Flutter Developer">
-  <meta property="og:description" content="Flutter apps for Android, iOS and the web. Seven live in the stores.">
+  <meta property="og:description" content="Flutter apps for Android, iOS and the web. Seven live in the stores, including apps with 10K+ downloads.">
+  <meta property="og:image" content="https://mdborhanuddin.netlify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Md Borhan Uddin — Flutter Developer">
+  <meta property="profile:first_name" content="Borhan">
+  <meta property="profile:last_name" content="Uddin">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Md Borhan Uddin — Flutter Developer">
+  <meta name="twitter:description" content="Flutter apps for Android, iOS and the web. Seven live in the stores.">
+  <meta name="twitter:image" content="https://mdborhanuddin.netlify.app/og-image.png">
+
+  <!-- Who this page is about, for search engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://mdborhanuddin.netlify.app/#person",
+        "name": "Md Borhan Uddin",
+        "alternateName": ["Borhan Uddin", "Md. Borhan Uddin", "Md Borhan", "Borhan"],
+        "givenName": "Borhan",
+        "familyName": "Uddin",
+        "jobTitle": "Flutter Developer",
+        "description": "Flutter developer with 3.5+ years building Android, iOS and Flutter Web apps; 7 apps live on Google Play and the App Store.",
+        "url": "https://mdborhanuddin.netlify.app/",
+        "image": "https://mdborhanuddin.netlify.app/assets/assets/borhan.jpg",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Cumilla",
+          "addressCountry": "BD"
+        },
+        "worksFor": { "@type": "Organization", "name": "DevxHub Ltd." },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Bangladesh Army International University of Science & Technology (BAIUST)"
+        },
+        "knowsAbout": ["Flutter", "Dart", "Android", "iOS", "Flutter Web", "Firebase",
+                       "BLoC", "Riverpod", "GetX", "Clean Architecture", "Google Maps", "Stripe"],
+        "sameAs": [
+          "https://github.com/Borhan-BAIUST",
+          "https://www.linkedin.com/in/mdborhan/",
+          "https://pub.dev/packages/flutter_zoom_image"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://mdborhanuddin.netlify.app/#website",
+        "url": "https://mdborhanuddin.netlify.app/",
+        "name": "Md Borhan Uddin",
+        "alternateName": ["Md Borhan Uddin Portfolio", "Borhan Uddin Portfolio"],
+        "about": { "@id": "https://mdborhanuddin.netlify.app/#person" },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://mdborhanuddin.netlify.app/#profile",
+        "url": "https://mdborhanuddin.netlify.app/",
+        "name": "Md Borhan Uddin — Flutter Developer Portfolio",
+        "mainEntity": { "@id": "https://mdborhanuddin.netlify.app/#person" },
+        "isPartOf": { "@id": "https://mdborhanuddin.netlify.app/#website" }
+      }
+    ]
+  }
+  </script>
+
   <meta name="theme-color" content="#12241D">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Borhan Uddin">
@@ -18,20 +94,120 @@
   <link rel="manifest" href="manifest.json">
   <style>
     html, body { margin: 0; height: 100%; background: #F4F0E8; }
-    #boot {
-      position: fixed; inset: 0; display: flex; align-items: flex-end;
-      padding: 40px; box-sizing: border-box;
-      font: 12px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
-      letter-spacing: .04em; color: #636A62;
+    /* Readable HTML copy of the page. Shown while the app loads; once Flutter
+       draws its first frame it stays in the page (so search engines can read it)
+       but sits behind the app. */
+    #seo {
+      position: fixed; inset: 0; overflow: auto; z-index: 1;
+      padding: 40px 24px; box-sizing: border-box;
+      font: 16px/1.6 Georgia, 'Times New Roman', serif; color: #0E1A16;
     }
+    #seo.behind { z-index: -1; overflow: hidden; pointer-events: none; }
+    #seo .wrap { max-width: 720px; margin: 0 auto; }
+    #seo h1 { font-weight: 400; font-size: 40px; line-height: 1.1; margin: 0 0 6px; }
+    #seo h2 { font-weight: 400; font-size: 24px; margin: 36px 0 8px;
+              border-top: 1px solid #0E1A16; padding-top: 12px; }
+    #seo h3 { font-weight: 400; font-size: 18px; margin: 16px 0 2px; }
+    #seo p, #seo li { margin: 4px 0; }
+    #seo ul { padding-left: 20px; }
+    #seo a { color: #0E1A16; }
+    #seo .meta { font: 12px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+                 letter-spacing: .04em; color: #636A62; text-transform: uppercase; }
+    #seo .loading { margin-bottom: 28px; }
   </style>
 </head>
 <body>
-  <div id="boot">MD BORHAN UDDIN — LOADING</div>
+  <main id="seo">
+    <div class="wrap">
+      <p class="meta loading">Loading the interactive portfolio…</p>
+
+      <header>
+        <h1>Md Borhan Uddin</h1>
+        <p class="meta">Flutter Developer — Android · iOS · Web — Cumilla, Bangladesh</p>
+        <p>I build Flutter apps for Android, iOS and the web — seven of them are live in the stores today.</p>
+        <p>Over 3.5 years at DevxHub and Webbysys I have owned apps end to end — architecture,
+          state management, payments, maps, notifications and store release — across ed-tech,
+          on-demand services, ride-sharing, e-commerce and healthcare.</p>
+        <ul>
+          <li>3.5+ years in Flutter</li>
+          <li>7 apps live in stores</li>
+          <li>10K+ downloads on one app</li>
+          <li>150 pub points on my own package</li>
+        </ul>
+      </header>
+
+      <section>
+        <h2>Work</h2>
+        <h3>SKMobile School — Ed-tech</h3>
+        <p>A learning platform where students buy engineering courses, stream lessons and download them to study offline. 5K+ downloads, 1,000+ students. BLoC, Stripe, Firebase, Clean Architecture.</p>
+        <h3>Muslim Times Pro — Lifestyle</h3>
+        <p>A daily companion for prayer, reading and worship tracking, tuned to each user's mosque and time zone. 10K+ downloads. BLoC, Firebase, Geolocator, home-screen widgets.</p>
+        <h3>FareNow — On-demand services</h3>
+        <p>Two connected apps: customers book home repairs, cleaning, rides and deliveries; providers manage jobs, routes and earnings. GetX, Stripe, Flutterwave, Google Maps.</p>
+        <h3>Ride-Share — Mobility</h3>
+        <p>Peer-to-peer ride sharing with live driver and passenger tracking. Riverpod, Google Maps SDK, Firebase Realtime Database.</p>
+        <h3>Proofsell — E-commerce</h3>
+        <p>A two-sided marketplace: a shopping app for customers and a companion app for vendors. Riverpod, Stripe, Flutterwave.</p>
+        <h3>MyHealthMatch — Healthcare</h3>
+        <p>A Flutter Web platform that matches patients with the right doctors and handles booking and messaging in the browser. <a href="https://myhealthmatch.com/">myhealthmatch.com</a></p>
+        <h3>Notivio — Productivity</h3>
+        <p>A reminder and notification manager with custom categories and flexible scheduling. BLoC, Firebase Cloud Messaging.</p>
+        <h3>247eSIM — Telecom</h3>
+        <p>Buy, activate and manage eSIM data plans for travel. GetX, carrier eSIM APIs.</p>
+        <h3>Skate App — Community</h3>
+        <p>A community app for skaters to log sessions, find spots and connect. BLoC, Firestore, Google Maps.</p>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+        <h3>Flutter Developer — DevxHub Ltd.</h3>
+        <p class="meta">Jun 2023 — Present</p>
+        <p>Owned end-to-end development of 7 production apps on Google Play and the App Store, across BLoC, Riverpod and GetX codebases built on Clean Architecture.</p>
+        <h3>Junior Flutter Developer — Webbysys</h3>
+        <p class="meta">Sep 2022 — May 2023</p>
+        <p>Built a student data collection app adopted by 3 schools to onboard 1,000+ students, an eSchool portal UI and hospital management modules.</p>
+        <h3>Mobile App Development Intern — Bakhrabad Gas Distribution Co. Ltd.</h3>
+        <p class="meta">May 2022 — Aug 2022</p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <h3>B.Sc. in Computer Science &amp; Engineering</h3>
+        <p>Bangladesh Army International University of Science &amp; Technology (BAIUST), 2018 — 2022</p>
+      </section>
+
+      <section>
+        <h2>Toolkit</h2>
+        <p>Flutter, Dart, Flutter Web · BLoC, Riverpod, GetX, Provider · Clean Architecture, MVVM ·
+          Firebase (Auth, Firestore, Realtime DB, FCM), Supabase, REST APIs · Google Maps, Stripe,
+          Flutterwave · Unit and widget testing · Play Console, App Store Connect</p>
+      </section>
+
+      <section>
+        <h2>Open source</h2>
+        <p><a href="https://pub.dev/packages/flutter_zoom_image">flutter_zoom_image</a> — a published
+          Flutter package with two zoom widgets, ZoomImage and TileZoom. 150 pub points.</p>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>
+          <a href="mailto:borhanuddin3298@gmail.com">borhanuddin3298@gmail.com</a> ·
+          <a href="https://github.com/Borhan-BAIUST">GitHub</a> ·
+          <a href="https://www.linkedin.com/in/mdborhan/">LinkedIn</a> ·
+          <a href="assets/assets/MD_Borhan_Uddin_Resume.pdf">CV (PDF)</a>
+        </p>
+      </section>
+    </div>
+  </main>
+  <noscript>
+    <p style="position:fixed;bottom:0;left:0;right:0;margin:0;padding:10px 24px;background:#12241D;color:#EDE7DA;font:13px sans-serif;z-index:2">
+      Turn on JavaScript to see the interactive version of this portfolio.</p>
+  </noscript>
   <script>
     window.addEventListener('flutter-first-frame', function () {
-      var b = document.getElementById('boot');
-      if (b) b.remove();
+      var s = document.getElementById('seo');
+      if (s) s.classList.add('behind');
     });
   </script>
   <script src="flutter_bootstrap.js" async></script>
