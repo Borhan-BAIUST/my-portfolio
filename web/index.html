@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Md Borhan Uddin — Flutter Developer</title>
+  <meta name="description" content="Md Borhan Uddin, Flutter developer in Cumilla, Bangladesh. 3.5+ years building Android, iOS and Flutter Web apps, seven of them live in the stores.">
+  <meta property="og:title" content="Md Borhan Uddin — Flutter Developer">
+  <meta property="og:description" content="Flutter apps for Android, iOS and the web. Seven live in the stores.">
+  <meta name="theme-color" content="#12241D">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Borhan Uddin">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; height: 100%; background: #F4F0E8; }
+    #boot {
+      position: fixed; inset: 0; display: flex; align-items: flex-end;
+      padding: 40px; box-sizing: border-box;
+      font: 12px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+      letter-spacing: .04em; color: #636A62;
+    }
+  </style>
+</head>
+<body>
+  <div id="boot">MD BORHAN UDDIN — LOADING</div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var b = document.getElementById('boot');
+      if (b) b.remove();
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
